@@ -47,6 +47,7 @@ summary {
 .order {
     text-align: right;
     color: #ceeff7;
+    color: #ff5e00;
 }
 
 .order a {
@@ -90,5 +91,6 @@ summary {
         margin-left: 0;
     }
 }
+    
 
 
